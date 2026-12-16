@@ -1,0 +1,2 @@
+streamlit>=1.45,<2
+clickhouse-connect>=0.8,<2
