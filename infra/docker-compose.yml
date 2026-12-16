@@ -27,6 +27,7 @@ x-kafka-service: &kafka-service
 services:
   clickhouse:
     image: clickhouse/clickhouse-server:25.8
+    restart: unless-stopped
     environment:
       CLICKHOUSE_DB: streamify
       CLICKHOUSE_USER: streamify_admin
